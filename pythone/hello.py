@@ -1,1 +1,1 @@
-println("hello")
+print ("hello")

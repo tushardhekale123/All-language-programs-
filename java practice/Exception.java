@@ -15,7 +15,6 @@
 //     }
 // }
 
-
 //  UnChacked Exception
 
 // class Exception {
@@ -30,7 +29,6 @@
 //     }
 // }
 
-
 // Try
 
 // class Exception {
@@ -44,7 +42,6 @@
 //         }
 //     }
 // }
-
 
 // catch (ArithmeticException e)
 
@@ -62,7 +59,6 @@
 
 // e.getMessage()
 
-
 // class Exception {
 //     public static void main(String[] args) {
 //         try {
@@ -74,7 +70,6 @@
 //         }
 //     }
 // }
-
 
 // e.printStackTrace()
 
@@ -89,7 +84,6 @@
 //         }
 //     }
 // }
-
 
 //  finally
 
@@ -107,3 +101,57 @@
 //         }
 //     }
 // }
+
+// multiple catch
+
+// class Exception {
+//     public static void main(String[] args) {
+//         try {
+//             int[] numbers = {10,20,30,40,50};
+//             System.out.println(numbers[5]);
+//         }
+//         catch (ArithmeticException e) {
+//             System.out.println("Arithmetic problem");
+//         }
+//         catch (ArrayIndexOutOfBoundsException e) {
+//             System.out.println("invalid array index");
+//         }
+//     }
+// }
+
+// throw Keyword
+
+// class Exception {
+//     public static void main(String[] args) {
+
+//         int age = 15;
+
+//         if (age < 18) {
+//             throw new IllegalArgumentException("Age must be 18 or above");
+//         }
+
+//         System.out.println("Eligible");
+//     }
+// }
+
+
+// throw + catch
+
+// class Exception {
+//     public static void main(String[] args) {
+
+//         try {
+//             int age = 15;
+
+//             if (age < 18) {
+//                 throw new IllegalArgumentException("Not eligible");
+//             }
+
+//             System.out.println("Eligible");
+//         }
+//         catch (IllegalArgumentException e) {
+//             System.out.println(e.getMessage());
+//         }
+//     }
+// }
+
