@@ -134,10 +134,58 @@
 
 
 
-for a in range(2, 41 , 2):
-    print (a)
+# for a in range(2, 41 , 2):
+#     print (a)
 
 
 
-for a in range(1, 41 , 2):
-    print (a)
+# for a in range(1, 41 , 2):
+#     print (a)
+
+
+
+# Box pattern printing
+
+# for r in range (1 , 6):
+#     for c in range (1 , 6):
+#         print ("*", end = ' ')
+#     print ()
+
+
+# r = int(input("Enter the number of rows: "))
+# c = int(input("Enter the number of columns: "))
+# print ("Box pattern printing")
+# for r in range (1 , r + 1):
+#     for c in range (1 ,c + 1):
+#         print ("*", end  = ' ')
+#     print ()
+
+
+
+
+# for r in range (1 , 6):
+#     for c in range (1 , r + 1):
+#         print ("*", end = ' ')
+#     print ()
+
+
+# for r in range (6 , 0, -1):
+#     for c in range (1 , r + 1):
+#         print ("*", end = ' ')
+#     print ()
+
+
+for r in range (1 , 6):
+    for s in range (1 , (6 - r)+ 1 ):
+        print (" ", end = ' ')
+    for c in range (1 , r +1):
+        print ("*", end = ' ')
+    print ()
+
+
+for r in range (6 , 0, -1):
+    for s in range (1 , (6 - r)+ 1 ):
+        print (" ", end = ' ')  
+    for c in range (1 , r + 1):
+        print ("*", end = ' ')  
+    print ()
