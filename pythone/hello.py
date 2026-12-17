@@ -249,11 +249,69 @@
     
 
 
-n = 2 
-r = 1 
-while (r <= 5):
-    c = 1 
-    while ( c<= r ):
-        print (n, end = ' ')
-        n += 2
-        c += 1
+# n = 3 
+# r = 1 
+# while (r <= 5):
+#     c = 1 
+#     while ( c<= r ):
+#         print (n, end = ' ')
+#         n += 3
+#         c += 1
+#     print ()
+#     r += 1  
+
+# n = 30 
+# r = 1 
+# while (r <= 5):
+#     c = 1 
+#     while ( c<= r ):
+#         print (n, end = ' ')
+#         n -= 2
+#         c += 1
+#     print ()
+#     r += 1  
+
+
+
+# city = ["Pune", "Mumbai", "Nagpur", "Nashik", "Aurangabad"]
+# city.append("Solapur")
+# print(city)
+
+
+
+# city = ["Pune", "Mumbai", "Nagpur", "Nashik", "Aurangabad"]
+# city.pop(2)
+# print(city)
+
+
+# list1 = [1,34,65,85,96,47]
+# print ("original list is ", list1)
+# list1.insert(2,11)
+# print (list1)
+
+
+
+# def wish():
+#     print ("Good Morning")  
+# wish()
+
+# def wish(name):
+#     print("Good Morning",name)
+# wish("Tushar")
+
+# def wish():
+#     r = int(input("Enter redius  "))
+#     a = 3.14*r*r
+#     print (a)
+# wish()
+
+
+
+def simpleintrest():
+    p = float(input("Enter principle amount "))
+    n = float(input("Enter no of year "))
+    r = float(input("Enter rate of intrest "))
+    s = (p*n*r)/100
+    print("total amount = ", p)
+    print("Simple intrest is = ", s )
+simpleintrest()
