@@ -175,17 +175,24 @@
 #     print ()
 
 
-for r in range (1 , 6):
-    for s in range (1 , (6 - r)+ 1 ):
-        print (" ", end = ' ')
-    for c in range (1 , r +1):
-        print ("*", end = ' ')
-    print ()
+# for r in range (1 , 6):
+#     for s in range (1 , (6 - r)+ 1 ):
+#         print (" ", end = ' ')
+#     for c in range (1 , r +1):
+#         print ("*", end = ' ')
+#     print ()
 
 
-for r in range (6 , 0, -1):
-    for s in range (1 , (6 - r)+ 1 ):
-        print (" ", end = ' ')  
-    for c in range (1 , r + 1):
-        print ("*", end = ' ')  
-    print ()
+# for r in range (6 , 0, -1):
+#     for s in range (1 , (6 - r)+ 1 ):
+#         print (" ", end = ' ')  
+#     for c in range (1 , r + 1):
+#         print ("*", end = ' ')  
+#     print ()
+
+
+
+i =1 
+while (i <= 10):
+    print (i, end = ' ')
+    i += 1 
