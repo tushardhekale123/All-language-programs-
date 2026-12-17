@@ -192,7 +192,68 @@
 
 
 
-i =1 
-while (i <= 10):
-    print (i, end = ' ')
-    i += 1 
+# i =1 
+# while (i <= 10):
+#     print (i, end = ' ')
+#     i += 1 
+
+
+
+# r = 1 
+# while (r <= 5):
+#     c = 1 
+#     while (c <= r):
+#         print ("*", end = ' ')
+#         c += 1
+#     print ()
+#     r += 1 
+
+
+# r = 5 
+# while (r >= 1):
+#     c = 1 
+#     while (c <= r):
+#         print ("*", end = ' ')
+#         c += 1
+#     print ()
+#     r -= 1
+
+
+# r = 1 
+# while (r <= 5):
+#     s =1 
+#     while (s <= (5 -r)):
+#         print (" ",end = ' ')
+#         s += 1 
+#     c = 1 
+#     while (c <= 2*r - 1):
+#         print ("*", end = ' ')
+#         c = c + 1
+#     print ()
+#     r += 1
+        
+
+
+# r = 1 
+# while ( r <= 5):
+#     s = 1 
+#     while (s <= 5 -r ):
+#         print (" ",end  =' ')
+#         s += 1 
+#     c = 1 
+#     while (c <= 2*r - 1):
+#         print (c, end = ' ')
+#         c += 1
+#     print ()
+#     r += 1  
+    
+
+
+n = 2 
+r = 1 
+while (r <= 5):
+    c = 1 
+    while ( c<= r ):
+        print (n, end = ' ')
+        n += 2
+        c += 1
